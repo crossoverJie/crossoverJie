@@ -32,12 +32,12 @@
 ### Blogs posts
 
 <!-- BLOG-POST-LIST:START -->
+- [在 AI 快速迭代的时代，我把重心放回了睡觉和锻炼](http://crossoverjie.top/2026/12/16/fitness/ai-fitness/)
 - [高强度用它半年后，我彻底离不开这个自己手搓的 Agent 了](http://crossoverjie.top/2026/12/02/AI/botler/my-personal-agent/)
 - [装了一年 SKILLS，我用 SkillDeck 做了次体检](http://crossoverjie.top/2026/11/17/AI/skilldeck-upgrade01/)
 - [从 JetBrains 的亏损聊起](http://crossoverjie.top/2026/10/13/AI/JetBrains-loss/)
 - [我的 Agent 工作流：终端折腾了一圈，又回到了 Warp](http://crossoverjie.top/2026/09/23/AI/agent-workflow/)
 - [我做了一个 比 openclaw/workbuddy 更适合自己的用 Agent](http://crossoverjie.top/2026/08/25/AI/botler-agent-intro/)
-- [减脂用微信零碎记录饮食，剩下的交给 Agent](http://crossoverjie.top/2026/08/11/AI/%E5%BE%AE%E4%BF%A1%E9%9B%B6%E7%A2%8E%E8%AE%B0%E5%BD%95%E9%A5%AE%E9%A3%9F-%E4%BA%A4%E7%BB%99Agent/)
 <!-- BLOG-POST-LIST:END -->
 
 
